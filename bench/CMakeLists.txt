@@ -1,0 +1,19 @@
+add_executable(bench_engine
+  bench_engine.cpp
+)
+target_link_libraries(bench_engine
+  PRIVATE
+  orderbook
+  benchmark::benchmark
+  benchmark::benchmark_main
+)
+
+add_executable(bench_gateway
+  bench_gateway.cpp
+)
+target_link_libraries(bench_gateway
+  PRIVATE
+  orderbook
+  benchmark::benchmark
+  benchmark::benchmark_main
+)

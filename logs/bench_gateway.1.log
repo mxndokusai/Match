@@ -1,0 +1,7 @@
+-----------------------------------------------------------------------------------
+Benchmark                         Time             CPU   Iterations UserCounters...
+-----------------------------------------------------------------------------------
+BM_Decode_ZeroCopy/128         1572 us         1566 us          364 bytes_per_second=553.798Mi/s msg/s=6.38587M/s
+BM_Decode_ZeroCopy/4096        1344 us         1344 us          521 bytes_per_second=645.131Mi/s msg/s=7.43903M/s
+BM_Decode_ZeroCopy/65536       1358 us         1358 us          512 bytes_per_second=638.652Mi/s msg/s=7.36432M/s
+BM_Decode_CopyBody              667 us          667 us         1073 fields/msg=9.8 msg/s=15.0005M/s

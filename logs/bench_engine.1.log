@@ -1,0 +1,35 @@
+--------------------------------------------------------------------------------
+Benchmark                                      Time             CPU   Iterations
+--------------------------------------------------------------------------------
+BM_Book_AddLimit<NaiveBook>                 62.7 ns         62.7 ns      9146800
+BM_Book_AddLimit<UnorderedBook>             50.8 ns         50.9 ns     10000000
+BM_Book_AddLimit<SortedVecBook>             51.8 ns         51.1 ns     10000000
+BM_Book_AddLimit<Book<>>                    20.2 ns         20.1 ns     35579839
+BM_Book_Cancel<NaiveBook>                   50.3 ns         50.3 ns     10000000
+BM_Book_Cancel<UnorderedBook>               23.4 ns         23.4 ns     28839325
+BM_Book_Cancel<SortedVecBook>               69.0 ns         69.0 ns      7725548
+BM_Book_Cancel<Book<>>                      13.8 ns         13.8 ns     49141527
+BM_Book_MatchMarket<NaiveBook>/1            19.6 ns         19.6 ns     35065912 depth=1 fills_per_op=1
+BM_Book_MatchMarket<NaiveBook>/4            89.2 ns         89.1 ns      7412104 depth=4 fills_per_op=4
+BM_Book_MatchMarket<NaiveBook>/16            457 ns          457 ns      1428090 depth=16 fills_per_op=16
+BM_Book_MatchMarket<NaiveBook>/64           4935 ns         4934 ns       146467 depth=64 fills_per_op=64
+BM_Book_MatchMarket<UnorderedBook>/1        20.0 ns         20.0 ns     35217315 depth=1 fills_per_op=1
+BM_Book_MatchMarket<UnorderedBook>/4        93.7 ns         93.6 ns      6967297 depth=4 fills_per_op=4
+BM_Book_MatchMarket<UnorderedBook>/16        498 ns          498 ns      1441639 depth=16 fills_per_op=16
+BM_Book_MatchMarket<UnorderedBook>/64       5111 ns         5111 ns       100000 depth=64 fills_per_op=64
+BM_Book_MatchMarket<SortedVecBook>/1        19.1 ns         19.1 ns     36225511 depth=1 fills_per_op=1
+BM_Book_MatchMarket<SortedVecBook>/4        90.1 ns         90.1 ns      7970059 depth=4 fills_per_op=4
+BM_Book_MatchMarket<SortedVecBook>/16        453 ns          453 ns      1572042 depth=16 fills_per_op=16
+BM_Book_MatchMarket<SortedVecBook>/64       4943 ns         4943 ns       132442 depth=64 fills_per_op=64
+BM_Book_MatchMarket<Book<>>/1               16.6 ns         16.2 ns     44317733 depth=1 fills_per_op=1
+BM_Book_MatchMarket<Book<>>/4               81.2 ns         80.8 ns      9164833 depth=4 fills_per_op=4
+BM_Book_MatchMarket<Book<>>/16               530 ns          530 ns      1378395 depth=16 fills_per_op=16
+BM_Book_MatchMarket<Book<>>/64              5430 ns         5429 ns       131497 depth=64 fills_per_op=64
+BM_Engine_AddLimit                          4.08 ns         4.08 ns    152500173
+BM_Engine_Cancel                             320 ns          284 ns      2558005
+BM_Engine_MatchMarket/1                     16.8 ns         16.8 ns     40636012 depth=1 fills_per_op=1
+BM_Engine_MatchMarket/4                     67.3 ns         67.3 ns     10345002 depth=4 fills_per_op=4
+BM_Engine_MatchMarket/16                     715 ns          715 ns       920096 depth=16 fills_per_op=16
+BM_Engine_MatchMarket/64                    8522 ns         8522 ns       101534 depth=64 fills_per_op=64
+BM_Engine_E2E/0                             79.8 ns         79.8 ns     10000000 mix=0
+BM_Engine_E2E/1                              176 ns          176 ns     10000000 mix=1
